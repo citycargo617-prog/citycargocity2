@@ -309,7 +309,7 @@ const SAMPLE_SHIPMENTS = {
     to: 'Jaipur Industrial Area',
     vehicle: 'HR-55-AN-3914 (19ft Container)',
     driver: 'Rajesh Singh',
-    driverPhone: '+91 96514 29006',
+    driverPhone: '+91 91513 13100',
     status: 'In Highway Transit',
     speed: 68,
     progress: 72,
@@ -329,7 +329,7 @@ const SAMPLE_SHIPMENTS = {
     to: 'Pune Hinjewadi Phase 2',
     vehicle: 'MH-12-QX-8821 (14ft Eicher)',
     driver: 'Suresh Verma',
-    driverPhone: '+91 96514 29006',
+    driverPhone: '+91 91513 13100',
     status: 'Out for Final Delivery',
     speed: 46,
     progress: 88,
@@ -405,7 +405,7 @@ function loadShipmentTelemetry(lrCode) {
       to: 'Destination Warehouse',
       vehicle: 'DL-01-AX-9921 (GPS Verified)',
       driver: 'Verified Partner Driver',
-      driverPhone: '+91 96514 29006',
+      driverPhone: '+91 91513 13100',
       status: 'Live Satellite Tracking Active',
       speed: 64,
       progress: 60,
@@ -616,7 +616,7 @@ function openBookingModal() {
   if (!modal) return;
 
   const refNumber = `CC-${Math.floor(1000 + Math.random() * 9000)}`;
-  const phone = document.getElementById('contactPhone')?.value || '+91 96514 29006';
+  const phone = document.getElementById('contactPhone')?.value || '+91 91513 13100';
 
   document.getElementById('modalBookingRef').textContent = refNumber;
   document.getElementById('modalRoute').textContent = `${currentCalculatedFare.origin} → ${currentCalculatedFare.dest}`;
